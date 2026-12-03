@@ -11,6 +11,9 @@ Troubleshooting Steps Performed:
 3. Ran Windows Update Troubleshooter.
 4. Inspected C:\Windows\SoftwareDistribution size and services (wuauserv, bits, cryptsvc).
 
+(Screenshots/Screenshot 2026-12-03 124140.png)
+
+
 Root Cause:
 Corrupted Windows Update cache (SoftwareDistribution and catroot2).
 
