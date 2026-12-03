@@ -1,0 +1,16 @@
+Ticket ID: INC-2026-002
+Priority: Medium
+Category: Windows Update
+Reported by: User (Finance)
+Device: Windows 11 LaptopUser Report:
+“Windows Update has been stuck at 0% for two days. Error code 0x80070002 / 0x8024402c.”
+
+Troubleshooting Steps Performed:
+1. Checked Windows Update history and Service status.
+2. Verified internet connectivity.
+3. Ran Windows Update Troubleshooter.
+4. Inspected C:\Windows\SoftwareDistribution size and services (wuauserv, bits, cryptsvc).
+
+Root Cause:
+Corrupted Windows Update cache (SoftwareDistribution and catroot2).
+
